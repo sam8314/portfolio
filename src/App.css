@@ -24,7 +24,7 @@
 }
 
 /* Dark theme with RGB variables */
-.dark {
+.light {
   --clr-bg: #1f1638;
   --clr-bg-rgb: 31, 22, 56;
   --clr-bg-alt: #2a1f4e;
@@ -35,6 +35,20 @@
   --clr-primary-rgb: 192, 132, 252;
   --shadow: rgba(0, 0, 0, 0.18) 0px 10px 36px 0px,
     rgba(0, 0, 0, 0.08) 0px 0px 0px 1px;
+}
+
+/*light theme with green accents*/
+.dark {
+  --clr-bg: #f8faf5;
+  --clr-bg-rgb: 248, 250, 245;
+  --clr-bg-alt: #eef2e8;
+  --clr-fg: #1f2d1a;
+  --clr-fg-rgb: 31, 45, 26;
+  --clr-fg-alt: #0f1a0c;
+  --clr-primary: #2e7d32;
+  --clr-primary-rgb: 46, 125, 50;
+  --shadow: rgba(0, 0, 0, 0.08) 0px 10px 36px 0px,
+    rgba(0, 0, 0, 0.04) 0px 0px 0px 1px;
 }
 
 main {
@@ -75,7 +89,7 @@ main {
   height: 0.2em;
   position: absolute;
   bottom: 0;
-  background-color: #8050b1;
+  background-color: #2e7d32;
   transition: width 0.2s ease-in;
 }
 
