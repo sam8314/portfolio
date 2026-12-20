@@ -14,6 +14,7 @@ const Navbar = () => {
             <Link
               to={{ pathname: '/', hash: '#projects' }}
               className='link link--nav'
+              style={{ color: 'whitesmoke' }}
             >
               {strings.navProjects}
             </Link>
@@ -25,6 +26,7 @@ const Navbar = () => {
             <Link
               to={{ pathname: '/', hash: '#skills' }}
               className='link link--nav'
+              style={{ color: 'whitesmoke' }}
             >
               {strings.navSkills}
             </Link>
@@ -36,6 +38,7 @@ const Navbar = () => {
             <Link
               to={{ pathname: '/', hash: '#contact' }}
               className='link link--nav'
+            style={{ color: 'whitesmoke' }}
             >
               {strings.navContact}
             </Link>
@@ -46,6 +49,7 @@ const Navbar = () => {
           <Link
             to='/education'
             className='link link--nav'
+            style={{ color: 'whitesmoke' }}
           >
             {strings.navEducation}
           </Link>

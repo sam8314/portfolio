@@ -95,7 +95,7 @@ const translations = {
     openInNewTab: 'Ouvrir dans un nouvel onglet',
     openReport: 'Ouvrir le rapport',
     viewSourceCode: 'Voir le code source',
-    liveDemo: 'Démonstration',
+    liveDemo: 'Démo',
     moreAboutProject: 'En savoir plus sur le projet',
     toggleLanguageLabel: 'Changer de langue',
     languageButton: 'EN',

@@ -41,7 +41,7 @@
 .dark {
   --clr-bg: #f8faf5;
   --clr-bg-rgb: 248, 250, 245;
-  --clr-bg-alt: #eef2e8;
+  --clr-bg-alt: #c6e5ac;
   --clr-fg: #1f2d1a;
   --clr-fg-rgb: 31, 45, 26;
   --clr-fg-alt: #0f1a0c;
@@ -49,6 +49,7 @@
   --clr-primary-rgb: 46, 125, 50;
   --shadow: rgba(0, 0, 0, 0.08) 0px 10px 36px 0px,
     rgba(0, 0, 0, 0.04) 0px 0px 0px 1px;
+  --clr-white: whitesmoke;
 }
 
 main {

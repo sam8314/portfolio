@@ -42,11 +42,11 @@
   border-radius: 18px;
   
   /* Glassmorphism effect matching header */
-  background: rgba(0, 0, 0, 0.4);
+  background: rgba(0, 0, 0, 0.08);
   backdrop-filter: blur(10px) saturate(180%);
   -webkit-backdrop-filter: blur(10px);
   border: 1px solid rgba(255, 255, 255, 0.1);
-  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.2);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.08);
   transition: all 0.3s ease;
 }
 
@@ -61,11 +61,11 @@
 }
 
 .education-step:hover {
-  background: rgba(0, 0, 0, 0.5);
+  background: rgba(251, 252, 251, 0.123);
   backdrop-filter: blur(12px) saturate(190%);
   border-color: rgba(255, 255, 255, 0.2);
   transform: translateY(-2px);
-  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+  box-shadow: 0 8px 32px 0 rgba(248, 246, 246, 0.1);
 }
 
 .education-step__marker {
@@ -142,6 +142,7 @@
   flex-wrap: wrap;
   gap: 0.75em;
   margin-top: 0.75em;
+  color: var(clr--bg-alt);
 }
 
 .education-skill {
@@ -150,19 +151,18 @@
   font-size: 0.75rem;
   font-weight: 500;
   transition: all 0.3s ease;
+  background: rgba(0, 0, 0, 0.5);
   
   /* Glassmorphism effect for skills */
-  background: rgba(0, 0, 0, 0.4);
   backdrop-filter: blur(5px);
   -webkit-backdrop-filter: blur(5px);
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  color: var(--clr-fg-alt);
+  color: var(--clr-bg-alt);
   cursor: pointer;
 }
 
 .education-skill:hover {
   background: var(--clr-primary);
-  color: white;
+  color: var(--clr-white);
   transform: translateY(-2px);
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
 }
@@ -216,6 +216,10 @@
   color: var(--clr-fg);
 }
 
+.education-table td a {
+  color: var(--clr-bg-alt);
+}
+
 .education-table tr {
   transition: all 0.2s ease;
 }
@@ -229,17 +233,15 @@
 }
 
 .education-table tr:hover td {
-  background: rgba(0, 0, 0, 0.3);
+  background: rgba(0, 0, 0, 0.1);
   backdrop-filter: blur(5px);
 }
 
-/* First cell hover rounded corners */
 .education-table tr:hover td:first-child {
   border-top-left-radius: 12px;
   border-bottom-left-radius: 12px;
 }
 
-/* Last cell hover rounded corners */
 .education-table tr:hover td:last-child {
   border-top-right-radius: 12px;
   border-bottom-right-radius: 12px;
@@ -296,7 +298,7 @@
 .education-courses-table th {
   text-align: left;
   padding: 0.5rem 0.75rem;
-  color: var(--clr-fg-alt);
+  color: var(--clr-bg-alt);
   font-weight: 600;
   background: rgba(0, 0, 0, 0.3);
   backdrop-filter: blur(5px);
@@ -304,10 +306,12 @@
 
 .education-courses-table th:first-child {
   border-top-left-radius: 12px;
+  border-bottom-left-radius: 12px;
 }
 
 .education-courses-table th:last-child {
   border-top-right-radius: 12px;
+  border-bottom-right-radius: 12px;
 }
 
 .education-courses-table td {
@@ -330,7 +334,7 @@
 }
 
 .education-courses-table tr:hover td {
-  background: rgba(0, 0, 0, 0.3);
+  background: rgba(0, 0, 0, 0.05);
   backdrop-filter: blur(5px);
 }
 
@@ -342,36 +346,6 @@
 .education-courses-table tr:hover td:last-child {
   border-top-right-radius: 12px;
   border-bottom-right-radius: 12px;
-}
-
-/* Dark theme adjustments */
-.dark .education-step {
-  background: rgba(0, 0, 0, 0.5);
-  border-color: rgba(255, 255, 255, 0.08);
-}
-
-.dark .education-step:hover {
-  background: rgba(0, 0, 0, 0.6);
-  border-color: rgba(255, 255, 255, 0.15);
-}
-
-.dark .education-skill {
-  background: rgba(0, 0, 0, 0.5);
-}
-
-.dark .education-skill:hover {
-  background: var(--clr-primary);
-  color: white;
-}
-
-.dark .education-table th,
-.dark .education-courses-table th {
-  background: rgba(0, 0, 0, 0.5);
-}
-
-.dark .education-table tr:hover td,
-.dark .education-courses-table tr:hover td {
-  background: rgba(0, 0, 0, 0.4);
 }
 
 /* Responsive */

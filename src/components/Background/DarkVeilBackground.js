@@ -13,7 +13,7 @@ const DarkVeilBackground = ({ speed = 1.4 }) => (
     }}
   >
   <Grainient
-    colors={["#416c44", "#c6f0a0", "#d0ecb1", "#eeeaa8"]}
+    colors={["#8bbb8e", "#69a264", "#d0ecb1", "#f9f389"]}
     speed={1.4}
     grain={0.1}
     scale={1}

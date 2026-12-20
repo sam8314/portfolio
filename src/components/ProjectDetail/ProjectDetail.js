@@ -322,7 +322,7 @@ const ProjectDetail = () => {
                       </object>
                     </div>
                     <div className='pdf-report-info'>
-                      <h3>{getLocalizedValue(report.title, language)}</h3>
+                      <h4>{getLocalizedValue(report.title, language)}</h4>
                       <p>{getLocalizedValue(report.description, language)}</p>
                       <a
                         href={report.src}
